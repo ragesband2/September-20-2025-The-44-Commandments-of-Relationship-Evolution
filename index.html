@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>44 Commandments Links</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .table-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        a {
+            color: #2980b9;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #e74c3c;
+            text-decoration: underline;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            position: relative;
+            background-color: white;
+            margin: 5% auto;
+            padding: 20px;
+            width: 80%;
+            max-width: 800px;
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.3);
+            animation: slideIn 0.5s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .close {
+            position: absolute;
+            right: 15px;
+            top: 10px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            color: #aaa;
+            transition: color 0.3s;
+        }
+
+        .close:hover {
+            color: #e74c3c;
+        }
+
+        .content-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .image-container {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .text-content {
+            text-align: center;
+            max-width: 600px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .text-content h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 2em;
+        }
+
+        /* Animations */
+        @keyframes hueSaturation {
+            0%, 100% { filter: hue-rotate(0deg) saturate(100%); }
+            33% { filter: hue-rotate(120deg) saturate(130%); }
+            66% { filter: hue-rotate(240deg) saturate(160%); }
+        }
+
+        @keyframes glowEffect {
+            0% { box-shadow: 0 0 10px #ff0000; }
+            16.67% { box-shadow: 0 0 20px #ff8000; }
+            33.33% { box-shadow: 0 0 30px #ffff00; }
+            50% { box-shadow: 0 0 40px #00ff00; }
+            66.67% { box-shadow: 0 0 30px #0000ff; }
+            83.33% { box-shadow: 0 0 20px #8000ff; }
+            100% { box-shadow: 0 0 10px #ff0000; }
+        }
+
+        .animate-image, .animate-text {
+            animation: hueSaturation 2s ease-in-out infinite;
+        }
+
+        .glow-container {
+            animation: glowEffect 2s linear infinite;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            table {
+                font-size: 14px;
+            }
+            
+            .modal-content {
+                width: 95%;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>The 44 Commandments of Relationship Evolution</h1>
+    
+    <div class="table-container">
+        <table id="linksTable">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Table rows will be populated by JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="content-wrapper">
+                <div class="image-container glow-container">
+                    <img id="modalImage" src="" alt="Relationship Image">
+                </div>
+                <div class="text-content animate-text">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // List of links with extracted titles
+        const links = [
+            { url: 'https://ragesband2.github.io/September-20-2025-Relationship-Philosophy-Experiences/', title: 'Relationship Philosophy Experiences' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyong-Estilo-Open-vs-Closed/', title: 'Relasyong Estilo Open vs Closed' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyon-Styles-Comparison/', title: 'Relasyon Styles Comparison' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyon-at-Pag-ibig-Open-vs-Closed-Relationship/', title: 'Relasyon at Pag-ibig Open vs Closed Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Pagbabago-sa-Relasyong-Romantiko/', title: 'Pagbabago sa Relasyong Romantiko' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Reasons-for-Preferring-Open-Relationships-Over-Closed-Ones/', title: 'Reasons for Preferring Open Relationships Over Closed Ones' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Open-Relationship-vs-Closed-Relationship/', title: 'Open Relationship vs Closed Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyong-Pagbukas-vs-Relasyong-Sarado/', title: 'Relasyong Pagbukas vs Relasyong Sarado' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras/', title: 'Comparison of Relationship Eras' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyon-Era-Comparison/', title: 'Relasyon Era Comparison' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Pagkakaiba-ng-Open-Relationship-at-Closed-Relationship/', title: 'Pagkakaiba ng Open Relationship at Closed Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relationship-Era-Analysis/', title: 'Relationship Era Analysis' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras-2/', title: 'Comparison of Relationship Eras 2' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Mga-Utos/', title: 'Mga Era ng Relasyon at Mga Utos' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian/', title: 'Mga Era ng Relasyon at Pagpipilian' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Pagbabago-sa-Relasyon-Dynamics/', title: 'Pagbabago sa Relasyon Dynamics' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras-Reasons-for-Open-Relationships/', title: 'Comparison of Relationship Eras Reasons for Open Relationships' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyong-Pagbukod-vs-Open-Relationship/', title: 'Relasyong Pagbukod vs Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relationship-Style-Comparison/', title: 'Relationship Style Comparison' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Rason-Bakit-Gusto-Ko-Open-Relationship/', title: 'Mga Rason Bakit Gusto Ko Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian-2/', title: 'Mga Era ng Relasyon at Pagpipilian 2' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyon-Eras-Comparison/', title: 'Relasyon Eras Comparison' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Estilo-ng-Relasyon-Monogamy-hanggang-Open-Relationship/', title: 'Mga Estilo ng Relasyon Monogamy hanggang Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Comparison-of-Relationship-Eras-3/', title: 'Comparison of Relationship Eras 3' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Ang-Rason-Bakit-Gusto-Ko-Na-Pumasok-sa-Open-Relationship/', title: 'Ang Rason Bakit Gusto Ko Na Pumasok sa Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian-3/', title: 'Mga Era ng Relasyon at Pagpipilian 3' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Pagkumpara-ng-mga-Relasyon-Era/', title: 'Pagkumpara ng mga Relasyon Era' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Uri-ng-Relasyon-Isang-Pagkukumpara/', title: 'Mga Uri ng Relasyon Isang Pagkukumpara' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Pagpipilian-4/', title: 'Mga Era ng Relasyon at Pagpipilian 4' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Dahilan-Bakit-Gusto-Ko-Na-sa-Open-Relationship/', title: 'Mga Dahilan Bakit Gusto Ko Na sa Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Dahilan-Bakit-Hindi-Na-Gusto-sa-Tradisyonal-na-Relasyon/', title: 'Mga Dahilan Bakit Hindi Na Gusto sa Tradisyonal na Relasyon' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Uri-ng-Relasyon-Isang-Personal-na-Pagbabalik-tanaw/', title: 'Mga Uri ng Relasyon Isang Personal na Pagbabalik tanaw' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Rason-para-sa-Pagbabago-ng-Relasyon-Era/', title: 'Mga Rason para sa Pagbabago ng Relasyon Era' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Razon-para-sa-Open-Relationship/', title: 'Mga Razon para sa Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Pagkumpara-ng-mga-Relasyon-Era-2/', title: 'Pagkumpara ng mga Relasyon Era 2' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyon-Eras-at-Open-Relationship/', title: 'Relasyon Eras at Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mga-Era-ng-Relasyon-at-Dahilan-para-sa-Open-Relationship/', title: 'Mga Era ng Relasyon at Dahilan para sa Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Ang-Rason-Bakit-Gusto-Ko-na-sa-Open-Relationship/', title: 'Ang Rason Bakit Gusto Ko na sa Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mag-ina-minasaker-sa-Caloocan/', title: 'Mag-ina-minasaker sa Caloocan' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Mag-ina-minasaker-sa-Caloocan-2/', title: 'Mag-ina-minasaker sa Caloocan 2' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyon-Monogamy-vs-Open-Relationship/', title: 'Relasyon Monogamy vs Open Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Relasyon-Open-vs-Closed-Relationship/', title: 'Relasyon Open vs Closed Relationship' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Open-Relationship-vs-Closed-Relationship-2/', title: 'Open Relationship vs Closed Relationship 2' },
+            { url: 'https://ragesband2.github.io/September-20-2025-Open-Relationship-vs-Closed-Relationship-3/', title: 'Open Relationship vs Closed Relationship 3' }
+        ];
+
+        // Populate table
+        const tbody = document.querySelector('#linksTable tbody');
+        links.forEach(link => {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${link.title}</td>
+                <td><a href="#" onclick="openModal('${link.url}', '${link.title}')">${link.url}</a></td>
+            `;
+            tbody.appendChild(row);
+        });
+
+        // Modal functionality
+        const modal = document.getElementById('myModal');
+        const closeBtn = document.getElementsByClassName('close')[0];
+
+        function openModal(url, title) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalDescription').textContent = `Exploring the dynamics between open relationships and traditional closed relationships. This analysis covers relationship evolution, personal growth, and modern relationship philosophies.`;
+            document.getElementById('modalImage').src = `https://picsum.photos/seed/${encodeURIComponent(title)}/600/400.jpg`;
+            
+            // Start AI voice narration
+            speakText(`Welcome to ${title}. Exploring the fascinating world where love meets freedom.`);
+            
+            modal.style.display = 'block';
+        }
+
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                speechSynthesis.speak(utterance);
+            } else {
+                console.log('Speech synthesis not supported');
+            }
+        }
+
+        closeBtn.onclick = function() {
+            modal.style.display = 'none';
+            speechSynthesis.cancel(); // Stop any ongoing speech
+        }
+
+        window.onclick = function(event) {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+                speechSynthesis.cancel();
+            }
+        }
+
+        // Add keyboard support
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                modal.style.display = 'none';
+                speechSynthesis.cancel();
+            }
+        });
+    </script>
+</body>
+</html>
